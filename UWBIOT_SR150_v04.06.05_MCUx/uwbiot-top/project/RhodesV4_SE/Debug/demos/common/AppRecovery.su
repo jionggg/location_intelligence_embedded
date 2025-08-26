@@ -1,0 +1,4 @@
+C:/Users/limji/MCUXpressoIDE/BeoProject/UWBIOT_SR150_v04.06.05_MCUx/uwbiot-top/demos/common/AppRecovery.c:41:30:AppRecoveryTask	40	static
+C:/Users/limji/MCUXpressoIDE/BeoProject/UWBIOT_SR150_v04.06.05_MCUx/uwbiot-top/demos/common/AppRecovery.c:92:6:Start_AppRecoveryTask	40	static
+C:/Users/limji/MCUXpressoIDE/BeoProject/UWBIOT_SR150_v04.06.05_MCUx/uwbiot-top/demos/common/AppRecovery.c:107:6:Stop_AppRecoveryTask	8	static
+C:/Users/limji/MCUXpressoIDE/BeoProject/UWBIOT_SR150_v04.06.05_MCUx/uwbiot-top/demos/common/AppRecovery.c:113:6:Handle_ErrorScenario	8	static

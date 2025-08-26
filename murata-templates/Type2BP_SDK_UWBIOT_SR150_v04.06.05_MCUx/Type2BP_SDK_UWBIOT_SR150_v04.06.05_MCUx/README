@@ -1,0 +1,21 @@
+CONTENTS:
+SDK                  :UWBIOT_SR150_v04.06.05_MCUx.zip
+Patch                :2bp_prebuilt_v04.06.05.patch
+Prebuild Binary :Standalone binary for Type2BP EVK(v04.06.05)
+PnP Script files  :MTD-SCP-144_DS-TWR_SR150_Unicast_v04.06.05_Rev1.0
+Guide                :Type 2BP Starting Software Development Guide_Rev4.6.pdf
+Readme            :README(This file)
+
+This SDK is designed for Type2BP-EVK.
+While the SDK provided by NXP is designed for Rhodes4 board which is NXP's reference board, adjustments need to be made to reflect settings for the Type2BP-EVK.
+By applying the included patch file, you can ensure optimal performance, so please make sure to apply the patch file. 
+Please refer to Guide (Section 6 Applying Patch file) for instructions on how to apply the patch file.
+Additionally, this guide describes a series of operation steps, so please use this guide as a reference for evaluation.
+
+Furthermore, we have included binary files(Prebuild Binary) of sample demo applications built with the SDK that has had the patch file applied. Please also make use of these binary files.
+
+For a simple operation check, it is recommended to operate in PnP mode.
+To run in PnP mode, you need to start the script file on the PC side.
+See the Quick Start Guide for more information.
+For PnP mode binary files, write the following files included in SDK to Type2BP-EVK.
+UWBIOT_SR150_v04.06.05_MCUx\uwbiot-top\binaries\Rhodes4\pnp3MFW_Rhodes4_SR150-v04.06.05.bin

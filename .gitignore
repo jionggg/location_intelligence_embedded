@@ -1,0 +1,3 @@
+# Ignore MCUXpresso IDE support packages and workspace metadata
+.mcuxpressoide_packages_support/
+.metadata/
